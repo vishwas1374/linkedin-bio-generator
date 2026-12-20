@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Create a clear, authentic LinkedIn bio and headline in minutes." />
+  <title>BioCraft — LinkedIn Bio Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">b.</span><span>BioCraft</span></a>
+    <nav><a href="#how">How it works</a><a href="#generator">Generator</a><span class="nav-pill">Free tool</span></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✦</span> YOUR NEXT OPPORTUNITY STARTS HERE</div>
+      <h1>Make your first<br><em>impression</em> count.</h1>
+      <p class="hero-copy">Turn your experience, strengths and ambitions into a LinkedIn bio that sounds like you — only clearer, sharper and more confident.</p>
+      <a class="primary-link" href="#generator">Create my bio <span>↗</span></a>
+      <div class="hero-note"><span class="dot"></span> No sign-up · No data stored · Ready in minutes</div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="profile-card"><div class="profile-top"><div class="avatar">JD</div><div><b>Jordan Davis</b><small>Product thinker · Builder · Learner</small></div><span class="verified">✓</span></div><div class="mini-line wide"></div><div class="mini-line"></div><div class="mini-line mid"></div><div class="tag-row"><span>Problem solving</span><span>Product</span><span>Growth</span></div><div class="card-foot"><span>ABOUT</span><span>✦ A story worth reading</span></div></div><div class="float-chip chip-one">✦ Clear & authentic</div><div class="float-chip chip-two">↗ Career-ready</div></div>
+    </section>
+    <section class="workspace" id="generator">
+      <div class="section-heading"><div><div class="eyebrow">THE BIO BUILDER</div><h2>Let’s tell your story.</h2><p>Share a few details. We’ll shape them into a polished profile.</p></div><div class="step-count"><span>01</span> / 02</div></div>
+      <div class="builder-grid">
+        <form id="bioForm" class="form-panel">
+          <div class="panel-heading"><span class="number">01</span><div><h3>Your details</h3><p>Start with the essentials.</p></div></div>
+          <div class="field-grid">
+            <label class="field full">Your name<input id="name" placeholder="e.g. Alex Morgan" maxlength="60" /></label>
+            <label class="field">Current role / title<input id="role" placeholder="e.g. BTech Student" maxlength="80" /></label>
+            <label class="field">Industry / field<input id="industry" placeholder="e.g. Computer Science" maxlength="80" /></label>
+            <label class="field full">Skills <span class="optional">Separate with commas</span><input id="skills" placeholder="e.g. C, problem solving, teamwork, UI design" maxlength="220" /></label>
+            <label class="field full">Experience, projects or education<textarea id="experience" rows="3" placeholder="What have you worked on, studied or achieved? Include internships, projects, coursework or volunteering." maxlength="500"></textarea></label>
+            <label class="field full">What are you working towards?<textarea id="goal" rows="2" placeholder="e.g. Exploring software development and looking for opportunities to learn and contribute." maxlength="250"></textarea></label>
+            <label class="field full">A standout achievement <span class="optional">Optional</span><input id="achievement" placeholder="e.g. Built a campus event app with a 4-person team" maxlength="220" /></label>
+          </div>
+          <div class="tone-wrap"><div class="tone-label">Choose your tone</div><div class="tone-options">
+            <label><input type="radio" name="tone" value="professional" checked><span>Professional</span></label>
+            <label><input type="radio" name="tone" value="confident"><span>Confident</span></label>
+            <label><input type="radio" name="tone" value="friendly"><span>Friendly</span></label>
+            <label><input type="radio" name="tone" value="student"><span>Student</span></label>
+          </div></div>
+          <button class="generate-btn" type="submit">Generate my LinkedIn bio <span>✦</span></button>
+          <p class="privacy-note">🔒 Your details stay in this browser. This demo generates text locally.</p>
+        </form>
+        <aside class="result-panel">
+          <div class="result-head"><div><div class="eyebrow">YOUR PROFILE PREVIEW</div><h3>Made to sound like you.</h3></div><span class="live-dot">LIVE</span></div>
+          <div class="profile-preview"><div class="preview-cover"></div><div class="preview-avatar" id="previewInitials">Y</div><div class="preview-body"><div class="preview-name" id="previewName">Your name</div><div class="preview-role" id="previewRole">Your role or title · Your field</div><div class="preview-location">India · <span>Contact info</span></div><div class="preview-section"><b>ABOUT</b><p id="bioOutput">Your LinkedIn bio will appear here. Add a few details on the left, then select “Generate my LinkedIn bio” to create your first draft.</p></div><div class="preview-section headline-section"><b>SUGGESTED HEADLINE</b><p id="headlineOutput">Your role | Your strengths | Your direction</p></div></div></div>
+          <div class="result-actions"><button id="copyBio" class="copy-btn" type="button">Copy bio <span>↗</span></button><button id="copyHeadline" class="copy-btn secondary" type="button">Copy headline</button></div>
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+          <div class="tip"><span>✦</span><p><b>A quick tip</b><br>Keep your bio honest and specific. Add real examples, measurable outcomes and keywords that match the opportunities you want.</p></div>
+        </aside>
+      </div>
+    </section>
+    <section class="how" id="how"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>From blank page to<br><em>strong profile.</em></h2><div class="how-grid"><article><span>01</span><h3>Tell us about you</h3><p>Add your role, skills, projects and the direction you’re heading.</p></article><article><span>02</span><h3>Choose your voice</h3><p>Pick a tone that feels right — professional, confident, friendly or student.</p></article><article><span>03</span><h3>Make it yours</h3><p>Generate a draft, copy it and personalize the final details on LinkedIn.</p></article></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">b.</span><span>BioCraft</span></a><span>Built to help good stories get noticed.</span><span>© 2026 BioCraft</span></footer>
+  <script src="script.js"></script>
+body{font-family:"DM Sans",sans-serif} 
+</body>
+</html>
